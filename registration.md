@@ -4,3 +4,4 @@ Student can register using :
 - Email
 - Phone num
 - Password
+- location
